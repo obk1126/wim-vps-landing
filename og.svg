@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="-10%" r="100%">
+      <stop offset="0%" stop-color="#143b41"/>
+      <stop offset="48%" stop-color="#16202A"/>
+      <stop offset="100%" stop-color="#0B141B"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="92%" r="60%">
+      <stop offset="0%" stop-color="#0FB5AE" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0FB5AE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <rect x="551" y="125" width="21" height="14" fill="#ECF1F3"/><rect x="614" y="125" width="21" height="14" fill="#ECF1F3"/>
+  <rect x="544" y="139" width="98" height="14" fill="#ECF1F3"/>
+  <rect x="537" y="153" width="112" height="14" fill="#ECF1F3"/>
+  <rect x="530" y="167" width="126" height="14" fill="#ECF1F3"/>
+  <rect x="530" y="181" width="140" height="14" fill="#ECF1F3"/>
+  <rect x="537" y="195" width="119" height="14" fill="#ECF1F3"/>
+  <rect x="551" y="209" width="91" height="14" fill="#ECF1F3"/>
+  <rect x="663" y="181" width="14" height="14" fill="#ECF1F3"/><rect x="670" y="167" width="14" height="14" fill="#ECF1F3"/><rect x="677" y="153" width="14" height="14" fill="#ECF1F3"/>
+  <rect x="558" y="167" width="14" height="8" fill="#0FB5AE"/><rect x="607" y="167" width="14" height="8" fill="#0FB5AE"/>
+  <text x="700" y="150" font-family="-apple-system,sans-serif" font-size="30" font-weight="800" fill="#0FB5AE" opacity="0.8">z</text>
+  <text x="724" y="122" font-family="-apple-system,sans-serif" font-size="40" font-weight="800" fill="#0FB5AE" opacity="0.5">z</text>
+
+  <text x="600" y="305" text-anchor="middle" font-family="-apple-system,'Apple SD Gothic Neo',sans-serif" font-size="34" font-weight="700" fill="#0FB5AE" letter-spacing="-1">위시켓이 만든 VPS</text>
+  <text x="600" y="440" text-anchor="middle" font-family="-apple-system,'Apple SD Gothic Neo',sans-serif" font-size="140" font-weight="800" fill="#ffffff" letter-spacing="-6">Wim</text>
+  <text x="600" y="515" text-anchor="middle" font-family="-apple-system,'Apple SD Gothic Neo',sans-serif" font-size="32" font-weight="500" fill="#9fb0bb" letter-spacing="-1">신뢰할 수 있는 환경 위에, 원클릭 배포.</text>
+  <text x="600" y="575" text-anchor="middle" font-family="-apple-system,'Apple SD Gothic Neo',sans-serif" font-size="22" font-weight="700" fill="#0FB5AE">aws 공식 파트너</text>
+</svg>
